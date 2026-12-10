@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Verdant</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_add_action">Add transaction or holding</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_update_price">Update price</string>
+    <string name="cd_empty_illustration">Empty financial ledger illustration</string>
+    <string name="settings_title">Appearance &amp; Preferences</string>
+    <string name="theme_section_title">Color Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="currency_section_title">Display Currency</string>
+    <string name="data_section_title">Local Data</string>
+    <string name="load_demo_data">Load Sample Portfolio &amp; Expenses</string>
+    <string name="clear_all_data">Clear All Local Data</string>
+</resources>

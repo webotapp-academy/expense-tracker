@@ -1,0 +1,6 @@
+{
+  "name": "Verdant",
+  "description": "Offline personal expense tracker, monthly category budgets, and investment portfolio tracker with interactive charts and dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
